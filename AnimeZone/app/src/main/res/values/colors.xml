@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="pink_accent">#E91E8C</color>
+    <color name="pink_light">#FF6BB8</color>
+    <color name="gold">#FFD700</color>
+    <color name="green_airing">#4CAF50</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_dark">#0A0A0F</color>
+    <color name="surface">#12121A</color>
+    <color name="surface_2">#1E1E2A</color>
+    <color name="divider">#2A2A3A</color>
+
+    <!-- Text -->
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#888899</color>
+
+    <!-- System -->
+    <color name="colorPrimary">#E91E8C</color>
+    <color name="colorPrimaryVariant">#B0006A</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#FF6BB8</color>
+    <color name="colorBackground">#0A0A0F</color>
+    <color name="colorSurface">#12121A</color>
+    <color name="colorOnBackground">#FFFFFF</color>
+    <color name="colorOnSurface">#FFFFFF</color>
+</resources>
